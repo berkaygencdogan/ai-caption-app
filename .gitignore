@@ -1,0 +1,29 @@
+# =====================
+# Frontend (Expo)
+# =====================
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/expo-env.d.ts
+
+# =====================
+# Backend (Python)
+# =====================
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+
+# =====================
+# OS / Tooling
+# =====================
+.DS_Store
+.env
+.env*.local
+
+# =====================
+# Native builds
+# =====================
+ios/
+android/
